@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    background: linear-gradient(to right, #4facfe, #00f2fe); 
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+}
+
+.container { 
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    padding: 20px;
+}
+
+h1 {
+    
+    color: black; 
+    font-size: 48px; 
+    font-weight: bold;
+    display: flex; /* To align the emoji/image and text */
+    align-items: center;
+    gap: 10px; /* Space between emoji and text */
+    margin-bottom: 30px; /* Increase space below the title */
+}
+
+h1::before {
+    content: "🌤️"; 
+    font-size: 1.2em;
+}
+
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    padding: 12px 15px; 
+    width: 250px; 
+    border: none;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 20px; 
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #00c6ff;
+}
+
+.weather-info {
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+}  
+
+.weather-info img {
+    width: 80px;
+    height: 80px;
+}
